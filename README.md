@@ -160,8 +160,5 @@ OK: Eva es atendida antes del reintento
 OK: reintento exitoso por 2580 céntimos
 ```
 
-## Entrega académica
+## Entrega académica realizada
 
-La consigna `EI_Evaluacion_Final_30710.pdf` se consultó en una copia local fuera del repositorio. El NRC 30710 coincide con el README original y el nombre del PDF. Conviene confirmarlo con el equipo porque el nombre del repositorio incluye 4682.
-
-- **Video de exposición en YouTube**. [Falta incorporar el enlace real de la exposición con las cámaras encendidas.](https://youtu.be/CiFQuUcHITQ)
