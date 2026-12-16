@@ -123,6 +123,15 @@ La distribución de módulos procede del README inicial del equipo. Los cambios 
 
 La integración de consola y caja y la nueva prueba se prepararon localmente en `feat/integracion`. La tabla refleja los aportes anteriores a esa integración.
 
+## Matriz de participación grupal
+
+| Integrante | Desarrollo | Exposición |
+|---|---|---|
+| Joseph Gianmarco Soberon Leon | ✅ Sí | ✅ Sí |
+| Claudio Garcia Perez | ✅ Sí | ❌ No |
+| Percy Daniel Perez Rojas | ✅ Sí | ❌ No |
+| Gustavo Aarón Cruz Mírez | ✅ Sí | ✅ Sí |
+
 ## Verificación y evidencias
 
 Compilación y ejecución local con JDK 21.0.12.1 y `--release 21`. Las cuatro pruebas originales pasaron antes y después de la integración. Cada comprobación fallida detiene la clase con `AssertionError`.
