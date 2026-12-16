@@ -12,7 +12,7 @@
 - **Institución:** ISIL
 - **Carrera:** Ciencia de Datos e Inteligencia Artificial
 - **Curso:** Algoritmo y Estructura de Datos Basados en Inteligencia Artificial
-- **NRC:** 30710
+- **NRC:** 4682
 - **Evaluación:** Evaluación Integral Final (EI)
 - **Equipo:** Grupo 7
 - **Docente:** Wilder Julio Espinoza Bravo
