@@ -128,7 +128,7 @@ La integración de consola y caja y la nueva prueba se prepararon localmente en 
 | Integrante | Desarrollo | Exposición |
 |---|---|---|
 | Joseph Gianmarco Soberon Leon | ✅ Sí | ✅ Sí |
-| Claudio Garcia Perez | ✅ Sí | ❌ No |
+| Claudio Garcia Perez | ✅ Sí | ✅ Sí |
 | Percy Daniel Perez Rojas | ✅ Sí | ❌ No |
 | Gustavo Aarón Cruz Mírez | ✅ Sí | ✅ Sí |
 
